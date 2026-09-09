@@ -1,21 +1,26 @@
 ## 👋 Hi there! I'm Emmanuel Ozoemena
 
-I am a frontend developer with a strong focus on building responsive, accessible, and performance-optimized web applications. My work emphasizes clarity, maintainability, and seamless user experience.
+I'm a Full Stack Developer specializing in the MERN stack and Next.js, with a strong focus on building responsive, high-performance web applications and integrating RESTful APIs. I enjoy working across the entire stack — from crafting clean, accessible UI to designing scalable server-side logic and efficient data models.
 
-I am proficient in modern frontend technologies including:
+### 🛠️ Tech Stack
 
-- Languages: HTML5, CSS3, JavaScript (ES6+), TypeScript
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js, Tailwind CSS, SASS/SCSS
+- **Backend & Database:** Node.js, Express.js, MongoDB, PostgreSQL, Prisma ORM
+- **Payments & Integrations:** Flutterwave, Paystack, Nodemailer, Third-Party API Integration
+- **Tools & DevOps:** Git & GitHub, Postman, Vercel, Render, Figma
 
-- Frameworks/Libraries: React.js, Next.js, SASS, Tailwind CSS, Bootstrap
+### 🎯 What I Focus On
 
-- Tools: Git & GitHub, Figma
+- Building and integrating RESTful APIs that connect seamlessly with frontend interfaces
+- Writing clean, maintainable, well-structured code across the stack
+- Optimizing performance — from API response times to page load speed
+- Translating UI/UX designs into functional, responsive applications
 
-- Practices: Responsive Design, Version Control, API Integration, Cross-Browser Compatibility
+### 🌱 Currently
 
-I continuously seek opportunities to contribute to meaningful projects and collaborate with other developers. My repositories reflect both personal learning initiatives and practical implementations of frontend solutions.
+Open to Full Stack / Backend / Frontend opportunities where I can contribute to real-world products and keep growing across the stack.
 
-Feel free to explore my projects, suggest improvements, or connect for potential collaborations.
-
+Feel free to explore my repositories, suggest improvements, or reach out to connect and collaborate.
 
 ## 📫 Connect with Me
 
