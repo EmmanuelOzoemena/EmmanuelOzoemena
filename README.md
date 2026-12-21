@@ -1,6 +1,6 @@
 ## 👋 Hello! 
 
-# My name is Emmanuel Ozoemena.
+My name is Emmanuel Ozoemena.
 
 I'm a Full Stack Developer specializing in the MERN stack and Next.js, with a strong focus on building responsive, high-performance web applications and integrating RESTful APIs. I enjoy working across the entire stack — from crafting clean, accessible UI to designing scalable server-side logic and efficient data models.
 
